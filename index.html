@@ -1,0 +1,474 @@
+Index · HTML
+Copy
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Por vs Para — Spanish Grammar Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0f172a;--bg-2:#141e33;--bg-3:#1a2744;--bg-card:#16213a;
+  --border:rgba(148,163,220,0.1);--border-2:rgba(148,163,220,0.18);
+  --por:#38bdf8;--por-dim:rgba(56,189,248,0.1);--por-border:rgba(56,189,248,0.22);
+  --para:#c084fc;--para-dim:rgba(192,132,252,0.1);--para-border:rgba(192,132,252,0.22);
+  --teal:#2dd4bf;--teal-dim:rgba(45,212,191,0.08);
+  --t1:#e2e8f8;--t2:#8fa3cc;--t3:#4a5e88;
+  --success:#34d399;--danger:#f87171;
+  --ff-d:'Fraunces',serif;--ff-b:'Plus Jakarta Sans',sans-serif;
+  --rsm:8px;--rmd:14px;--rlg:20px;--rxl:28px;
+  --tr:.22s cubic-bezier(.4,0,.2,1)
+}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--t2);font-family:var(--ff-b);font-size:16px;line-height:1.75;overflow-x:hidden}
+body::before{content:'';position:fixed;inset:0;background-image:radial-gradient(ellipse 900px 600px at 90% -5%,rgba(56,189,248,0.07),transparent),radial-gradient(ellipse 700px 700px at -5% 90%,rgba(192,132,252,0.06),transparent);pointer-events:none;z-index:0}
+.w{max-width:1080px;margin:0 auto;padding:0 24px;position:relative;z-index:1}
+ 
+nav{position:sticky;top:0;z-index:100;background:rgba(15,23,42,0.9);backdrop-filter:blur(24px);-webkit-backdrop-filter:blur(24px);border-bottom:1px solid var(--border);padding:14px 0}
+.ni{display:flex;align-items:center;justify-content:space-between}
+.logo{font-family:var(--ff-d);font-size:22px;font-weight:700;color:var(--t1);text-decoration:none;display:flex;align-items:baseline;gap:6px}
+.lp{color:var(--por)}.lv{color:var(--t3);font-size:15px;font-weight:300;font-family:var(--ff-b)}.lpa{color:var(--para)}
+.nl{display:flex;align-items:center;gap:4px}
+.nl a{font-size:13px;color:var(--t2);text-decoration:none;padding:5px 14px;border-radius:100px;transition:all var(--tr)}
+.nl a:hover{background:rgba(148,163,220,0.08);color:var(--t1)}
+.nc{background:var(--por)!important;color:#0f172a!important;font-weight:600!important;padding:6px 18px!important}
+.nc:hover{background:#7dd3fc!important;box-shadow:0 0 18px rgba(56,189,248,0.3)!important}
+ 
+.hero{padding:96px 0 72px;text-align:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);border:1px solid rgba(45,212,191,0.25);background:rgba(45,212,191,0.06);padding:5px 16px;border-radius:100px;margin-bottom:32px}
+.eyebrow::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--teal);animation:blink 2s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.3}}
+h1{font-family:var(--ff-d);font-size:clamp(40px,7vw,78px);font-weight:700;color:var(--t1);line-height:1.06;letter-spacing:-2px;margin-bottom:24px}
+.hp{color:var(--por)}.hpa{color:var(--para)}
+.hsub{font-size:18px;font-weight:300;color:var(--t2);max-width:560px;margin:0 auto 40px;line-height:1.8}
+.hbts{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.btn-p{background:var(--por-dim);color:var(--por);border:1px solid var(--por-border);padding:9px 22px;border-radius:100px;font-size:14px;font-weight:500;text-decoration:none;transition:all var(--tr)}
+.btn-p:hover{background:rgba(56,189,248,0.2);box-shadow:0 0 20px rgba(56,189,248,0.2)}
+.btn-pa{background:var(--para-dim);color:var(--para);border:1px solid var(--para-border);padding:9px 22px;border-radius:100px;font-size:14px;font-weight:500;text-decoration:none;transition:all var(--tr)}
+.btn-pa:hover{background:rgba(192,132,252,0.2);box-shadow:0 0 20px rgba(192,132,252,0.2)}
+.btn-q{background:rgba(45,212,191,0.08);color:var(--teal);border:1px solid rgba(45,212,191,0.22);padding:9px 22px;border-radius:100px;font-size:14px;font-weight:500;text-decoration:none;transition:all var(--tr)}
+.btn-q:hover{background:rgba(45,212,191,0.16)}
+ 
+.twin{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:56px 0}
+.tc{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--rxl);padding:36px 32px;transition:border-color var(--tr),transform var(--tr)}
+.tc:hover{transform:translateY(-3px)}
+.tpc{border-top:3px solid var(--por)}.tpc:hover{border-color:var(--por)}
+.tpac{border-top:3px solid var(--para)}.tpac:hover{border-color:var(--para)}
+.ch{display:flex;align-items:baseline;gap:10px;margin-bottom:6px}
+.cw{font-family:var(--ff-d);font-size:38px;font-weight:700;letter-spacing:-1px}
+.wpor{color:var(--por)}.wpara{color:var(--para)}
+.cm{font-size:13px;color:var(--t3)}
+.ct{font-size:14px;color:var(--t2);margin-bottom:20px;line-height:1.65;font-style:italic;font-family:var(--ff-d)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tg{font-size:11px;font-weight:500;padding:3px 10px;border-radius:100px;letter-spacing:.03em}
+.tgp{background:var(--por-dim);color:var(--por);border:1px solid var(--por-border)}
+.tgpa{background:var(--para-dim);color:var(--para);border:1px solid var(--para-border)}
+ 
+.sec{padding:72px 0}
+.sl{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin-bottom:10px}
+.slp{color:var(--por)}.slpa{color:var(--para)}.slb{color:var(--teal)}
+h2{font-family:var(--ff-d);font-size:clamp(26px,4vw,44px);font-weight:700;color:var(--t1);letter-spacing:-1px;line-height:1.15;margin-bottom:14px}
+.ssub{font-size:17px;font-weight:300;color:var(--t2);max-width:520px;line-height:1.75;margin-bottom:48px}
+ 
+.ugrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px}
+.uc{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--rlg);padding:26px;transition:border-color var(--tr),transform var(--tr);position:relative;overflow:hidden}
+.uc::after{content:'';position:absolute;inset:0;opacity:0;transition:opacity var(--tr);pointer-events:none}
+.up::after{background:radial-gradient(circle at 0% 0%,rgba(56,189,248,0.07),transparent 55%)}
+.upa::after{background:radial-gradient(circle at 0% 0%,rgba(192,132,252,0.07),transparent 55%)}
+.uc:hover{transform:translateY(-2px)}.uc:hover::after{opacity:1}
+.up:hover{border-color:var(--por-border)}.upa:hover{border-color:var(--para-border)}
+.un{width:28px;height:28px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:600;margin-bottom:14px}
+.unp{background:var(--por-dim);color:var(--por);border:1px solid var(--por-border)}
+.unpa{background:var(--para-dim);color:var(--para);border:1px solid var(--para-border)}
+h3{font-family:var(--ff-d);font-size:17px;font-weight:500;color:var(--t1);margin-bottom:5px}
+.ur{font-size:12px;color:var(--t3);margin-bottom:14px;font-style:italic}
+.el{list-style:none;display:flex;flex-direction:column;gap:8px}
+.el li{font-size:13.5px;line-height:1.65;color:var(--t2);padding-left:14px;border-left:2px solid var(--border-2);transition:border-color var(--tr)}
+.up:hover .el li{border-left-color:rgba(56,189,248,0.35)}.upa:hover .el li{border-left-color:rgba(192,132,252,0.35)}
+.es{display:block;color:var(--t1);font-weight:500}
+.ee{display:block;color:var(--t3);font-size:12.5px;margin-top:1px}
+ 
+.ctw{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--rxl);overflow:hidden;margin-top:12px}
+.ctb{width:100%;border-collapse:collapse;font-size:14px}
+.ctb th{padding:13px 20px;text-align:left;font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--t3);border-bottom:1px solid var(--border);background:var(--bg-2)}
+.thp{color:var(--por)!important}.thpa{color:var(--para)!important}
+.ctb td{padding:13px 20px;border-bottom:1px solid var(--border);vertical-align:top;line-height:1.65;transition:background var(--tr)}
+.ctb tr:last-child td{border-bottom:none}
+.ctb tr:hover td{background:rgba(148,163,220,0.025)}
+.ctb td:first-child{color:var(--t2);font-size:13px}
+.tdp{color:var(--por);font-style:italic}.tdpa{color:var(--para);font-style:italic}
+.tdw{color:var(--t3);font-size:12.5px}
+ 
+.mg{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.mc{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--rlg);padding:24px;transition:border-color var(--tr)}
+.mc:hover{border-color:var(--border-2)}
+.mi{font-size:26px;margin-bottom:12px;display:block;line-height:1}
+.mt{font-family:var(--ff-d);font-size:16px;font-weight:500;color:var(--t1);margin-bottom:6px}
+.md{font-size:13.5px;color:var(--t2);line-height:1.7}
+.me{color:var(--teal);font-weight:500}
+ 
+.qw{background:var(--bg-card);border:1px solid var(--border);border-radius:var(--rxl);padding:40px;margin-top:12px}
+.qpb{height:3px;background:var(--border);border-radius:2px;margin-bottom:28px}
+.qpf{height:100%;border-radius:2px;transition:width .4s ease;background:linear-gradient(90deg,var(--por),var(--para))}
+.qm{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.qn{font-size:12px;color:var(--t3)}
+.qcb{font-size:11px;font-weight:500;padding:3px 10px;border-radius:100px;background:rgba(45,212,191,0.08);color:var(--teal);border:1px solid rgba(45,212,191,0.2)}
+.qt{font-family:var(--ff-d);font-size:18px;font-weight:500;color:var(--t1);line-height:1.55;margin-bottom:24px}
+.qt em{font-style:italic;color:var(--teal)}
+.qo{display:flex;flex-direction:column;gap:8px;margin-bottom:16px}
+.qob{padding:12px 18px;border:1px solid var(--border-2);border-radius:var(--rmd);cursor:pointer;font-size:14px;color:var(--t2);background:var(--bg-2);transition:all var(--tr);text-align:left;font-family:var(--ff-b)}
+.qob:hover:not(:disabled){border-color:rgba(45,212,191,0.35);background:rgba(45,212,191,0.04);color:var(--t1)}
+.qob.ok{border-color:var(--success);background:rgba(52,211,153,0.09);color:var(--success);font-weight:500}
+.qob.no{border-color:var(--danger);background:rgba(248,113,113,0.09);color:var(--danger)}
+.qob:disabled{cursor:default}
+.qfb{padding:14px 16px;border-radius:var(--rmd);font-size:14px;line-height:1.7;margin-bottom:16px}
+.qfb.ok{background:rgba(52,211,153,0.07);color:#6ee7b7;border-left:3px solid var(--success)}
+.qfb.no{background:rgba(248,113,113,0.07);color:#fca5a5;border-left:3px solid var(--danger)}
+.qnx{padding:10px 24px;border-radius:var(--rmd);border:1px solid var(--border-2);background:transparent;color:var(--t2);font-size:14px;cursor:pointer;font-family:var(--ff-b);transition:all var(--tr)}
+.qnx:hover{border-color:var(--teal);color:var(--teal);background:rgba(45,212,191,0.04)}
+.sc{text-align:center;padding:1rem 0}
+.sb{font-family:var(--ff-d);font-size:64px;font-weight:700;color:var(--teal);line-height:1}
+.sl2{font-size:14px;color:var(--t3);margin:8px 0 20px}
+.sm{font-size:15px;color:var(--t2);max-width:480px;margin:0 auto 28px;line-height:1.75}
+.sg{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:28px;text-align:left}
+.sgi{padding:10px 14px;border-radius:var(--rsm);background:var(--bg-2)}
+.sgq{font-size:11px;color:var(--t3);margin-bottom:3px}
+.sga{font-size:13px;font-weight:500}
+.sga.ok{color:var(--success)}.sga.no{color:var(--danger)}
+.rb{padding:11px 28px;border-radius:var(--rmd);border:1.5px solid var(--teal);background:transparent;color:var(--teal);font-size:15px;font-weight:500;cursor:pointer;font-family:var(--ff-b);transition:all var(--tr)}
+.rb:hover{background:var(--teal);color:#0f172a}
+ 
+footer{margin-top:80px;border-top:1px solid var(--border);padding:40px 0 28px}
+.fi{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+.fb2{font-family:var(--ff-d);font-size:18px;font-weight:500;color:var(--t1)}
+.fl{display:flex;gap:20px;flex-wrap:wrap}
+.fl a{font-size:13px;color:var(--t3);text-decoration:none;transition:color var(--tr)}
+.fl a:hover{color:var(--t1)}
+.fc{font-size:12px;color:var(--t3);margin-top:16px;text-align:center}
+ 
+@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+.hero>*{animation:fadeUp .55s ease both}
+.hero>*:nth-child(1){animation-delay:.05s}.hero>*:nth-child(2){animation-delay:.15s}
+.hero>*:nth-child(3){animation-delay:.25s}.hero>*:nth-child(4){animation-delay:.35s}
+ 
+@media(max-width:700px){
+  .twin{grid-template-columns:1fr}.nl{display:none}
+  .qw{padding:24px 18px}.ctb td,.ctb th{padding:10px 12px;font-size:13px}
+  h1{letter-spacing:-1px}.fi{flex-direction:column;text-align:center}.fl{justify-content:center}
+}
+</style>
+</head>
+<body>
+ 
+<nav>
+  <div class="w">
+    <div class="ni">
+      <a href="#" class="logo"><span class="lp">por</span><span class="lv">vs</span><span class="lpa">para</span></a>
+      <div class="nl">
+        <a href="#por">Por</a><a href="#para">Para</a>
+        <a href="#comparison">Comparison</a><a href="#memory">Memory Aids</a>
+        <a href="#quiz" class="nc">Take quiz</a>
+      </div>
+    </div>
+  </div>
+</nav>
+ 
+<div class="w">
+  <section class="hero">
+    <div class="eyebrow">Spanish Grammar · Intermediate</div>
+    <h1><span class="hp">Por</span> vs <span class="hpa">Para</span></h1>
+    <p class="hsub">Two prepositions. One English word. Master the logic behind each — and never guess again.</p>
+    <div class="hbts">
+      <a href="#por" class="btn-p">Explore POR →</a>
+      <a href="#para" class="btn-pa">Explore PARA →</a>
+      <a href="#quiz" class="btn-q">Take the quiz</a>
+    </div>
+  </section>
+ 
+  <div class="twin">
+    <div class="tc tpc">
+      <div class="ch"><span class="cw wpor">POR</span><span class="cm">looks backward &amp; around</span></div>
+      <p class="ct">"Because of, through, during, in exchange for"</p>
+      <div class="tags">
+        <span class="tg tgp">Cause</span><span class="tg tgp">Duration</span><span class="tg tgp">Exchange</span>
+        <span class="tg tgp">Movement through</span><span class="tg tgp">Agent (passive)</span>
+        <span class="tg tgp">Means</span><span class="tg tgp">On behalf of</span>
+      </div>
+    </div>
+    <div class="tc tpac">
+      <div class="ch"><span class="cw wpara">PARA</span><span class="cm">looks forward</span></div>
+      <p class="ct">"In order to, for (recipient), by (deadline), toward"</p>
+      <div class="tags">
+        <span class="tg tgpa">Purpose / Goal</span><span class="tg tgpa">Recipient</span>
+        <span class="tg tgpa">Deadline</span><span class="tg tgpa">Destination</span>
+        <span class="tg tgpa">Opinion</span><span class="tg tgpa">Contrast</span>
+      </div>
+    </div>
+  </div>
+ 
+  <section class="sec" id="por">
+    <div class="sl slp">POR — 8 Core Uses</div>
+    <h2>When to use <span style="color:var(--por)">por</span></h2>
+    <p class="ssub">Por anchors ideas in causes, exchanges, durations, movement, and the means by which things happen.</p>
+    <div class="ugrid">
+      <div class="uc up">
+        <div class="un unp">1</div><h3>Cause or Motive</h3><p class="ur">"Because of / due to / out of"</p>
+        <ul class="el">
+          <li><span class="es">Lo hice <strong>por</strong> amor.</span><span class="ee">I did it because of love.</span></li>
+          <li><span class="es">Gracias <strong>por</strong> tu ayuda.</span><span class="ee">Thank you for your help.</span></li>
+          <li><span class="es">Cerraron <strong>por</strong> la lluvia.</span><span class="ee">They closed due to the rain.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">2</div><h3>Exchange or Substitution</h3><p class="ur">"In exchange for / instead of"</p>
+        <ul class="el">
+          <li><span class="es">Cambié mi carro <strong>por</strong> uno nuevo.</span><span class="ee">I traded my car for a new one.</span></li>
+          <li><span class="es">Te doy €20 <strong>por</strong> ese libro.</span><span class="ee">I'll give you €20 for that book.</span></li>
+          <li><span class="es">Trabajé <strong>por</strong> ti hoy.</span><span class="ee">I worked in your place today.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">3</div><h3>Duration of Time</h3><p class="ur">"For (a span) / during"</p>
+        <ul class="el">
+          <li><span class="es">Viví en México <strong>por</strong> tres años.</span><span class="ee">I lived in Mexico for three years.</span></li>
+          <li><span class="es">Estudiamos <strong>por</strong> horas.</span><span class="ee">We studied for hours.</span></li>
+          <li><span class="es">Dormí <strong>por</strong> toda la tarde.</span><span class="ee">I slept throughout the afternoon.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">4</div><h3>Movement Through a Place</h3><p class="ur">"Through / along / around"</p>
+        <ul class="el">
+          <li><span class="es">Caminamos <strong>por</strong> el parque.</span><span class="ee">We walked through the park.</span></li>
+          <li><span class="es">El tren pasa <strong>por</strong> Madrid.</span><span class="ee">The train passes through Madrid.</span></li>
+          <li><span class="es">Viajamos <strong>por</strong> toda Europa.</span><span class="ee">We traveled all around Europe.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">5</div><h3>Agent in Passive Voice</h3><p class="ur">"By (who performed the action)"</p>
+        <ul class="el">
+          <li><span class="es">Fue escrito <strong>por</strong> Cervantes.</span><span class="ee">It was written by Cervantes.</span></li>
+          <li><span class="es">La canción fue compuesta <strong>por</strong> Bach.</span><span class="ee">The song was composed by Bach.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">6</div><h3>Means of Communication</h3><p class="ur">"By / via / through a medium"</p>
+        <ul class="el">
+          <li><span class="es">Te llamo <strong>por</strong> teléfono.</span><span class="ee">I'll call you by phone.</span></li>
+          <li><span class="es">Lo enviaron <strong>por</strong> correo.</span><span class="ee">They sent it by mail.</span></li>
+          <li><span class="es">Nos vemos <strong>por</strong> videollamada.</span><span class="ee">We meet via video call.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">7</div><h3>Approximate Time or Location</h3><p class="ur">"Around / in the area of"</p>
+        <ul class="el">
+          <li><span class="es">Corro <strong>por</strong> la mañana.</span><span class="ee">I run in the morning.</span></li>
+          <li><span class="es">Vivo <strong>por</strong> aquí.</span><span class="ee">I live around here.</span></li>
+        </ul>
+      </div>
+      <div class="uc up">
+        <div class="un unp">8</div><h3>On Behalf Of / In Favor Of</h3><p class="ur">"Fighting for / in support of"</p>
+        <ul class="el">
+          <li><span class="es">Lucho <strong>por</strong> mis hijos.</span><span class="ee">I fight on behalf of my children.</span></li>
+          <li><span class="es">Voté <strong>por</strong> ese candidato.</span><span class="ee">I voted for that candidate.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="sec" id="para">
+    <div class="sl slpa">PARA — 6 Core Uses</div>
+    <h2>When to use <span style="color:var(--para)">para</span></h2>
+    <p class="ssub">Para points forward — toward goals, recipients, destinations, and deadlines.</p>
+    <div class="ugrid">
+      <div class="uc upa">
+        <div class="un unpa">1</div><h3>Purpose or Goal</h3><p class="ur">"In order to / so that"</p>
+        <ul class="el">
+          <li><span class="es">Estudio <strong>para</strong> aprender.</span><span class="ee">I study in order to learn.</span></li>
+          <li><span class="es">Necesito dinero <strong>para</strong> vivir.</span><span class="ee">I need money to live.</span></li>
+          <li><span class="es">Compré flores <strong>para</strong> decorar.</span><span class="ee">I bought flowers to decorate.</span></li>
+        </ul>
+      </div>
+      <div class="uc upa">
+        <div class="un unpa">2</div><h3>Recipient</h3><p class="ur">"For (someone who will receive it)"</p>
+        <ul class="el">
+          <li><span class="es">Este regalo es <strong>para</strong> ti.</span><span class="ee">This gift is for you.</span></li>
+          <li><span class="es">Hice una torta <strong>para</strong> mamá.</span><span class="ee">I made a cake for mom.</span></li>
+          <li><span class="es">¿Hay un mensaje <strong>para</strong> mí?</span><span class="ee">Is there a message for me?</span></li>
+        </ul>
+      </div>
+      <div class="uc upa">
+        <div class="un unpa">3</div><h3>Deadline</h3><p class="ur">"By / due by (a point in time)"</p>
+        <ul class="el">
+          <li><span class="es">Lo necesito <strong>para</strong> el viernes.</span><span class="ee">I need it by Friday.</span></li>
+          <li><span class="es">La tarea es <strong>para</strong> mañana.</span><span class="ee">The homework is due tomorrow.</span></li>
+          <li><span class="es">Termínalo <strong>para</strong> las cinco.</span><span class="ee">Finish it by five o'clock.</span></li>
+        </ul>
+      </div>
+      <div class="uc upa">
+        <div class="un unpa">4</div><h3>Destination</h3><p class="ur">"Headed to / bound for"</p>
+        <ul class="el">
+          <li><span class="es">Salgo <strong>para</strong> Madrid mañana.</span><span class="ee">I leave for Madrid tomorrow.</span></li>
+          <li><span class="es">Este vuelo va <strong>para</strong> Lima.</span><span class="ee">This flight is headed to Lima.</span></li>
+        </ul>
+      </div>
+      <div class="uc upa">
+        <div class="un unpa">5</div><h3>Opinion or Perspective</h3><p class="ur">"For / in the opinion of"</p>
+        <ul class="el">
+          <li><span class="es"><strong>Para</strong> mí, es muy difícil.</span><span class="ee">For me, it's very difficult.</span></li>
+          <li><span class="es"><strong>Para</strong> los expertos, no es problema.</span><span class="ee">In the experts' view, it's not a problem.</span></li>
+        </ul>
+      </div>
+      <div class="uc upa">
+        <div class="un unpa">6</div><h3>Surprising Contrast</h3><p class="ur">"Considering / for (defies expectations)"</p>
+        <ul class="el">
+          <li><span class="es"><strong>Para</strong> ser principiante, tocas muy bien.</span><span class="ee">For a beginner, you play very well.</span></li>
+          <li><span class="es"><strong>Para</strong> tener 80 años, se ve joven.</span><span class="ee">For someone who's 80, he looks young.</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="sec" id="comparison">
+    <div class="sl slb">Side-by-Side</div>
+    <h2>The same "for" — two different meanings</h2>
+    <p class="ssub">These pairs show how one English word splits into two Spanish prepositions depending on the relationship expressed.</p>
+    <div class="ctw">
+      <table class="ctb">
+        <thead>
+          <tr>
+            <th>Context</th>
+            <th class="thp">POR sentence</th>
+            <th class="thpa">PARA sentence</th>
+            <th>Why they differ</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>Duration vs Deadline</td><td class="tdp">Estudié <strong>por</strong> dos horas</td><td class="tdpa">Lo necesito <strong>para</strong> el lunes</td><td class="tdw">Span of time = por · Point-in-time limit = para</td></tr>
+          <tr><td>On behalf of vs Recipient</td><td class="tdp">Lo hice <strong>por</strong> ti (in your place)</td><td class="tdpa">Lo hice <strong>para</strong> ti (as a gift)</td><td class="tdw">Substitution = por · Receives something = para</td></tr>
+          <tr><td>Movement through vs Destination</td><td class="tdp">Pasamos <strong>por</strong> Sevilla</td><td class="tdpa">Salimos <strong>para</strong> Sevilla</td><td class="tdw">Passing through = por · Heading to = para</td></tr>
+          <tr><td>Cause vs Purpose</td><td class="tdp">Gracias <strong>por</strong> venir</td><td class="tdpa">Estudio <strong>para</strong> aprender</td><td class="tdw">Reason why = por · Goal/aim = para</td></tr>
+          <tr><td>Exchange vs Goal</td><td class="tdp">Lo cambié <strong>por</strong> €50</td><td class="tdpa">Ahorro <strong>para</strong> comprarlo</td><td class="tdw">Trade/swap = por · Future goal = para</td></tr>
+          <tr><td>Support vs Receiving</td><td class="tdp">Voté <strong>por</strong> ella</td><td class="tdpa">Compré esto <strong>para</strong> ella</td><td class="tdw">Voted in favor of = por · She will receive it = para</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+ 
+  <section class="sec" id="memory">
+    <div class="sl slb">Memory Aids</div>
+    <h2>How to remember the difference</h2>
+    <div class="mg">
+      <div class="mc">
+        <span class="mi">⏪</span>
+        <div class="mt">POR = looks backward</div>
+        <p class="md">Ask: <span class="me">why did it happen?</span> (cause), <span class="me">how long?</span> (duration), <span class="me">what was exchanged?</span> Por explains things already happening or completed.</p>
+      </div>
+      <div class="mc">
+        <span class="mi">⏩</span>
+        <div class="mt">PARA = looks forward</div>
+        <p class="md">Ask: <span class="me">what's the goal?</span> (purpose), <span class="me">who gets it?</span> (recipient), <span class="me">by when?</span> (deadline). Para points toward something in the future.</p>
+      </div>
+      <div class="mc">
+        <span class="mi">🔁</span>
+        <div class="mt">The "for" substitution test</div>
+        <p class="md">Can you replace "for" with <span class="me">"because of"</span> or <span class="me">"in exchange for"</span>? Use por. Can you replace it with <span class="me">"in order to"</span> or <span class="me">"intended for"</span>? Use para.</p>
+      </div>
+      <div class="mc">
+        <span class="mi">🧠</span>
+        <div class="mt">The DREGS + PROD trick</div>
+        <p class="md"><strong style="color:var(--por)">POR</strong>: <span class="me">D</span>uration · <span class="me">R</span>eason · <span class="me">E</span>xchange · <span class="me">G</span>ratitude · <span class="me">S</span>ubstitution<br><strong style="color:var(--para)">PARA</strong>: <span class="me">P</span>urpose · <span class="me">R</span>ecipient · <span class="me">O</span>pinion · <span class="me">D</span>estination/Deadline</p>
+      </div>
+    </div>
+  </section>
+ 
+  <section class="sec" id="quiz">
+    <div class="sl slb">Practice</div>
+    <h2>Test your knowledge</h2>
+    <p class="ssub">10 questions covering all key distinctions. Detailed explanations with every answer.</p>
+    <div class="qw"><div id="qz"></div></div>
+  </section>
+</div>
+ 
+<footer>
+  <div class="w">
+    <div class="fi">
+      <div class="fb2"><span style="color:var(--por)">por</span><span style="color:var(--t3);font-size:14px;font-family:var(--ff-b);font-weight:300"> vs </span><span style="color:var(--para)">para</span></div>
+      <div class="fl">
+        <a href="#por">POR uses</a><a href="#para">PARA uses</a>
+        <a href="#comparison">Comparison</a><a href="#memory">Memory aids</a><a href="#quiz">Quiz</a>
+      </div>
+    </div>
+    <p class="fc">Spanish Grammar Reference · Built for Netlify · 2026</p>
+  </div>
+</footer>
+ 
+<script>
+const Q=[
+  {c:"Duration vs Deadline",q:"<em>Estudié _____ cinco horas para el examen.</em> — Choose the correct preposition.",o:["para","por","de","en"],a:1,f:"Duration of time (a span) uses <em>por</em>. Five hours is how long the studying lasted — a span, not a deadline. <em>Para el examen</em> already signals the purpose in this sentence."},
+  {c:"Purpose",q:"Translate: <em>'I'm saving money in order to travel.'</em>",o:["Ahorro dinero por viajar.","Ahorro dinero para viajar.","Ahorro dinero por el viaje.","Ahorro dinero para el viaje mío."],a:1,f:"<em>Para + infinitive</em> = purpose (in order to). <em>Por + infinitive</em> would imply cause (because of traveling), which changes the meaning entirely."},
+  {c:"Exchange",q:"Which sentence correctly means <em>'I traded my bicycle for a scooter'?</em>",o:["Cambié mi bicicleta para una moto.","Cambié mi bicicleta por una moto.","Cambié mi bicicleta para tener una moto.","Cambié mi bicicleta de una moto."],a:1,f:"Trades and exchanges always use <em>por</em>. The structure is <em>cambiar X por Y</em>. <em>Para</em> would signal purpose (in order to have a scooter), not an actual swap."},
+  {c:"Recipient vs On Behalf Of",q:"<em>'I cooked dinner FOR you'</em> — meaning: you will eat it (it's a meal for you).",o:["Cociné la cena por ti.","Cociné la cena para ti.","Cociné la cena por tú.","Cociné la cena para tú."],a:1,f:"When someone will <em>receive</em> something, use <em>para</em>. <em>Por ti</em> means 'in your place / on your behalf' — like cooking instead of you. Always use <em>ti</em> (not <em>tú</em>) after prepositions."},
+  {c:"Passive Voice",q:"Complete: <em>La sinfonía fue compuesta _____ Beethoven.</em>",o:["para","por","de","a"],a:1,f:"In passive constructions (<em>ser + past participle</em>), <em>por</em> introduces the agent who performed the action. <em>Fue compuesta por Beethoven</em> = it was composed by Beethoven."},
+  {c:"Destination vs Movement Through",q:"Which sentence means <em>'The train passes through Córdoba'?</em>",o:["El tren sale para Córdoba.","El tren pasa para Córdoba.","El tren pasa por Córdoba.","El tren va para Córdoba."],a:2,f:"Movement <em>through</em> a place = <em>por</em>. <em>Para Córdoba</em> would mean the train is headed TO Córdoba as its final destination. <em>Pasa por</em> = passes through."},
+  {c:"Contrast / Expectation",q:"Translate: <em>'For being so young, she writes very well.'</em>",o:["Por ser tan joven, escribe muy bien.","Para ser tan joven, escribe muy bien.","Por joven que sea, escribe muy bien.","Para joven, escribe muy bien."],a:1,f:"Surprising contrast uses <em>para</em>. <em>Para + infinitive</em> means 'considering / given that she is young, it's surprising how well she writes.' <em>Por</em> would imply cause, not contrast."},
+  {c:"Means of Communication",q:"<em>'I heard about the news via social media.'</em>",o:["Me enteré para las redes sociales.","Me enteré por las redes sociales.","Me enteré a través para redes.","Me enteré de las redes sociales."],a:1,f:"Means of transmission or communication use <em>por</em>. <em>Por las redes sociales</em> = through/via social media. <em>Para</em> would imply a destination or purpose, which doesn't apply here."},
+  {c:"Opinion / Perspective",q:"<em>'For me, this grammar rule is confusing.'</em>",o:["Por mí, esta regla es confusa.","Para mí, esta regla es confusa.","Por yo, esta regla es confusa.","Para yo, esta regla es confusa."],a:1,f:"Subjective opinion uses <em>para</em>. <em>Para mí</em> = in my opinion / from my perspective. Note: always use <em>mí</em> (with accent) after prepositions, never <em>yo</em>."},
+  {c:"Spot the Error",q:"Which sentence contains a grammatical ERROR?",o:["Gracias por tu paciencia.","Salgo para el aeropuerto a las seis.","Lo hice para amor.","Necesito el documento para el lunes."],a:2,f:"<em>'Lo hice para amor'</em> is wrong. Cause and motive use <em>por</em>: <em>Lo hice por amor</em>. <em>Para</em> looks forward (goals/recipients/deadlines); <em>por</em> looks backward at causes."}
+];
+ 
+let c=0,s=0,a=false,rs=[];
+ 
+function draw(){
+  const el=document.getElementById('qz');
+  if(c>=Q.length){showS(el);return;}
+  const q=Q[c];
+  const p=Math.round((c/Q.length)*100);
+  el.innerHTML=`<div class="qpb"><div class="qpf" style="width:${p}%"></div></div>
+    <div class="qm"><span class="qn">Question ${c+1} of ${Q.length}</span><span class="qcb">${q.c}</span></div>
+    <p class="qt">${q.q}</p>
+    <div class="qo">${q.o.map((o,i)=>`<button class="qob" id="b${i}" onclick="pick(${i})">${o}</button>`).join('')}</div>
+    <div id="fb"></div>
+    <div id="nav" style="display:none"><button class="qnx" onclick="nxt()">${c===Q.length-1?'See results →':'Next →'}</button></div>`;
+}
+ 
+function pick(i){
+  if(a)return;a=true;
+  const q=Q[c];const ok=i===q.a;
+  if(ok)s++;rs.push(ok);
+  document.querySelectorAll('.qob').forEach((b,idx)=>{
+    b.disabled=true;
+    if(idx===q.a)b.classList.add('ok');
+    if(idx===i&&!ok)b.classList.add('no');
+  });
+  document.getElementById('fb').innerHTML=`<div class="qfb ${ok?'ok':'no'}"><strong>${ok?'Correct!':'Incorrect'}</strong> — ${q.f}</div>`;
+  document.getElementById('nav').style.display='block';
+}
+ 
+function nxt(){c++;a=false;draw();}
+ 
+function showS(el){
+  const p=Math.round((s/Q.length)*100);
+  const m=p>=90?'Excellent! You have a genuine command of por vs. para.':
+           p>=70?'Great work! Review the exchange/recipient and movement/destination distinctions.':
+           p>=50?'Good effort! Focus on: por = cause/duration/exchange, para = goal/deadline/recipient.':
+           'Keep practicing! Core rule: por looks backward at causes, para looks forward at goals.';
+  el.innerHTML=`<div class="sc">
+    <div class="sb">${s}/${Q.length}</div>
+    <div class="sl2">${p}% correct</div>
+    <div class="sm">${m}</div>
+    <div class="sg">${rs.map((r,i)=>`<div class="sgi"><div class="sgq">Q${i+1}: ${Q[i].c}</div><div class="sga ${r?'ok':'no'}">${r?'✓ Correct':'✗ Incorrect'}</div></div>`).join('')}</div>
+    <button class="rb" onclick="restart()">Retry quiz</button>
+  </div>`;
+}
+ 
+function restart(){c=0;s=0;a=false;rs=[];draw();}
+draw();
+</script>
+</body>
+</html>
+ 
